@@ -37,63 +37,65 @@ class _CustomCartState extends State<CustomCart> {
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.of(context).size;
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Gap(10),
         Image.asset(widget.image, fit: BoxFit.cover, width: 120),
         Gap(15),
-        Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Gap(10),
-            CustomText(
-              text: widget.name.toUpperCase(),
-              color: AppColors.primary,
-              letter: 2,
-              size: 16,
-              weight: FontWeight.w400,
-            ),
-            Gap(7),
-            SizedBox(
-              width: size.width * 0.55,
-              child: CustomText(
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Gap(10),
+              CustomText(
+                text: widget.name.toUpperCase(),
+                color: AppColors.primary,
+                letter: 2,
+                size: 16,
+                weight: FontWeight.w400,
+              ),
+              Gap(7),
+              CustomText(
                 text: widget.description,
                 color: AppColors.secondary,
                 size: 14,
                 weight: FontWeight.w400,
               ),
-            ),
-            Gap(30),
-            Row(
-              children: [
-                qty(() {
-                  setState(() {
-                    if (number > 1) {
-                      number--;
+              Gap(30),
+              Row(
+                children: [
+                  qty(() {
+                    setState(() {
+                      if (number > 1) {
+                        number--;
+                        widget.onChange(number);
+                      }
+                    });
+                  }, 'assets/svgs/min.svg'),
+                  Gap(12),
+                  CustomText(
+                    text: '$number',
+                    color: AppColors.primary,
+                    size: 22,
+                  ),
+                  Gap(12),
+                  qty(() {
+                    setState(() {
+                      number++;
                       widget.onChange(number);
-                    }
-                  });
-                }, 'assets/svgs/min.svg'),
-                Gap(12),
-                CustomText(text: '$number', color: AppColors.primary, size: 22),
-                Gap(12),
-                qty(() {
-                  setState(() {
-                    number++;
-                    widget.onChange(number);
-                  });
-                }, 'assets/svgs/plus.svg'),
-              ],
-            ),
-            Gap(20),
-            CustomText(
-              text: '\$${(widget.price.toStringAsFixed(2))}',
-              color: AppColors.tertiary,
-              size: 18,
-            ),
-          ],
+                    });
+                  }, 'assets/svgs/plus.svg'),
+                ],
+              ),
+              Gap(20),
+              CustomText(
+                text: '\$${(widget.price.toStringAsFixed(2))}',
+                color: AppColors.tertiary,
+                size: 18,
+              ),
+            ],
+          ),
         ),
       ],
     );

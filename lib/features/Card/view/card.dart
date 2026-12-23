@@ -75,9 +75,8 @@ class _CardScreenState extends State<CardScreen> {
                   Gap(10),
 
                   /// Visa
-                  SizedBox(
-                    height: 270,
-                    width: double.infinity,
+                  AspectRatio(
+                    aspectRatio: 1.6,
                     child: PageView.builder(
                       controller: _pageController,
                       itemCount: _cards.length,
@@ -97,8 +96,6 @@ class _CardScreenState extends State<CardScreen> {
                             obscureCardCvv: false,
                             cardBgColor: _cardColors[index],
                             cardType: CardData.cardTypes[index],
-                            height: 210,
-                            width: double.infinity,
                             isHolderNameVisible: true,
                             onCreditCardWidgetChange: (value) {},
                           ),
