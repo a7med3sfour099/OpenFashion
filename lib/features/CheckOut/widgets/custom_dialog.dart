@@ -14,7 +14,7 @@ class CustomDialog extends StatelessWidget {
     return Container(
       color: Colors.white,
       constraints: BoxConstraints(
-        maxHeight: MediaQuery.of(context).size.height * 0.85,
+        maxHeight: MediaQuery.of(context).size.height * 0.60,
       ),
       width: double.infinity,
       child: Padding(
