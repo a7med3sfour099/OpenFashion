@@ -14,13 +14,14 @@ class ShippingMethod extends StatelessWidget {
       children: [
         CustomText(
           text: 'Shipping Method'.toUpperCase(),
-          color: AppColors.secondary.withOpacity(0.6),
+          color: AppColors.secondary.withValues(alpha: 0.6),
           size: 16,
           weight: FontWeight.w400,
         ),
 
-        Gap(15),
+        Gap(10),
         customContainer('Pickup at store', Icons.keyboard_arrow_down, true),
+        Gap(25),
       ],
     );
   }
