@@ -12,6 +12,7 @@ class CustomCart extends StatefulWidget {
     required this.price,
     required this.description,
     required this.onChange,
+    required this.qty,
   });
 
   final String name;
@@ -19,13 +20,21 @@ class CustomCart extends StatefulWidget {
   final double price;
   final String description;
   final Function(int) onChange;
+  final int qty;
 
   @override
   State<CustomCart> createState() => _CustomCartState();
 }
 
 class _CustomCartState extends State<CustomCart> {
-  int number = 1;
+  late int number;
+  @override
+  void initState() {
+    number = 1;
+    number = widget.qty;
+    super.initState();
+  }
+
   @override
   Widget build(BuildContext context) {
     final size = MediaQuery.of(context).size;
@@ -99,7 +108,7 @@ Widget qty(Function() onTap, svg) {
       decoration: BoxDecoration(
         shape: BoxShape.circle,
         border: Border.all(
-          color: AppColors.secondary.withOpacity(0.3),
+          color: AppColors.secondary.withValues(alpha: 0.3),
           width: 1,
         ),
       ),

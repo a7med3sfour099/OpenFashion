@@ -5,15 +5,20 @@ import 'package:openfashion/widgets/custom_text.dart';
 import 'package:openfashion/widgets/svg_icon.dart';
 
 class CustomButton extends StatelessWidget {
-  const CustomButton({super.key, required this.is_Svg, required this.title, required this.onTap});
+  const CustomButton({
+    super.key,
+    required this.isSvg,
+    required this.title,
+    required this.onTap,
+  });
 
-  final bool is_Svg;
+  final bool isSvg;
   final String title;
   final Function() onTap;
 
   @override
   Widget build(BuildContext context) {
-    bool isSvg = is_Svg;
+    bool isSvgs = isSvg;
     return GestureDetector(
       onTap: onTap,
       child: Container(
@@ -26,12 +31,12 @@ class CustomButton extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            isSvg
+            isSvgs
                 ? SvgIcon('assets/svgs/shopping bag.svg', Colors.white, 25)
                 : SizedBox.shrink(),
             Gap(15),
             CustomText(
-              text: '${title}'.toUpperCase(),
+              text: title.toUpperCase(),
               color: Colors.white,
               size: 22,
               weight: FontWeight.w500,
