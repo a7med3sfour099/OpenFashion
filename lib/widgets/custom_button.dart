@@ -35,11 +35,14 @@ class CustomButton extends StatelessWidget {
                 ? SvgIcon('assets/svgs/shopping bag.svg', Colors.white, 25)
                 : SizedBox.shrink(),
             Gap(15),
-            CustomText(
-              text: title.toUpperCase(),
-              color: Colors.white,
-              size: 22,
-              weight: FontWeight.w500,
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: CustomText(
+                text: title.toUpperCase(),
+                color: Colors.white,
+                size: 22,
+                weight: FontWeight.w500,
+              ),
             ),
           ],
         ),
