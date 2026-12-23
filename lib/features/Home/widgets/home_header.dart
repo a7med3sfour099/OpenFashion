@@ -47,7 +47,7 @@ class HomeHeader extends StatelessWidget {
                     left: 140,
                     child: SvgIcon(
                       'assets/texts/10.svg',
-                      AppColors.primary.withOpacity(0.5),
+                      AppColors.primary.withValues(alpha: 0.5),
                       245,
                     ),
                   ),
