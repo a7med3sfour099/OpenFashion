@@ -161,7 +161,7 @@ class _AddAddressState extends State<AddAddress> {
               CustomButton(
                 title: 'Add Now',
                 onTap: _saveAddress,
-                is_Svg: false,
+                isSvg: false,
               ),
               const Gap(10),
             ],
@@ -185,12 +185,12 @@ class _AddAddressState extends State<AddAddress> {
       decoration: InputDecoration(
         hintText: hint,
         hintStyle: TextStyle(
-          color: AppColors.secondary.withOpacity(0.5),
+          color: AppColors.secondary.withValues(alpha: 0.5),
           fontSize: 14,
           fontFamily: 'TenorSans',
         ),
         enabledBorder: UnderlineInputBorder(
-          borderSide: BorderSide(color: AppColors.secondary.withOpacity(0.3)),
+          borderSide: BorderSide(color: AppColors.secondary.withValues(alpha: 0.3)),
         ),
         focusedBorder: const UnderlineInputBorder(
           borderSide: BorderSide(color: AppColors.primary),

@@ -48,6 +48,7 @@ class _CheckoutState extends State<Checkout> {
                 image: widget.image,
                 price: widget.price,
                 description: widget.description,
+                qty: selectedQty,
                 onChange: (value) {
                   setState(() {
                     selectedQty = value;
@@ -98,7 +99,7 @@ class _CheckoutState extends State<Checkout> {
                   );
                 },
                 title: 'Checkout',
-                is_Svg: true,
+                isSvg: true,
               ),
               Gap(10),
             ],
