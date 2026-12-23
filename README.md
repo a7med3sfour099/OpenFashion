@@ -1,37 +1,47 @@
-# OpenFashion
+# OpenFashion 👗
 
-A Flutter e-commerce application for fashion, focused on a smooth checkout experience with multiple payment methods.
+A modern Flutter e-commerce application for fashion, featuring a seamless checkout experience, multi-card payment management, and a clean, responsive UI.
 
-> Convert UI/UX Design in Figma to Flutter Code
+> Converted from a UI/UX Figma design to production-ready Flutter code.
+
+---
 
 ## ✨ Features
 
-- Browse fashion products with a clean, modern UI
-- Product details and cart management
-- **Checkout flow** with address and shipping method
-- **Multiple payment cards** with a swipeable carousel (Mastercard, Visa, and others)
-- Card editing with persistent data per card
-- CVV validation (3 digits) with a clear error state
-- Payment success feedback (animated Snackbar)
-- Consistent theming with `AppColors` and reusable widgets
+- 🛍️ **Product Catalog** – Browse fashion products with a clean, modern layout
+- 🛒 **Shopping Cart** – Adjust quantities dynamically with real-time total calculation
+- 📍 **Address Management** – Add and edit shipping addresses with form validation
+- 💳 **Multi-Card Payment** – Swipeable card carousel supporting Mastercard, Visa, and others
+- 🔒 **CVV Validation** – Enforces 3-digit CVV with clear error feedback
+- ✏️ **Card Editing** – Edit saved card data per card index
+- ✅ **Payment Success Feedback** – Animated green Snackbar on successful order placement
+- 📱 **Responsive Layout** – Adapts to different screen sizes
 
-## 💻 Tech Stack
+---
+
+## 🛠️ Tech Stack
 
 | Category | Tools |
 |----------|-------|
 | Framework | Flutter |
 | Language | Dart |
-| UI | Material 3, `flutter_svg`, `gap` |
-| Payment | `flutter_credit_card` |
+| State Management | `setState` (local state) |
+| UI Components | Material 3, `flutter_svg`, `gap` |
+| Payment Widgets | `flutter_credit_card` |
 | Icons | `ionicons`, `cupertino_icons`, custom SVGs |
 | App Icons | `flutter_launcher_icons` |
-| Lints | `flutter_lints` |
+| Linting | `flutter_lints` |
+| Testing | `flutter_test`, LCOV coverage |
+
+---
 
 ## 📋 Requirements
 
 - Flutter SDK `^3.13.2`
-- Android SDK `compileSdk 36` (or at least 34)
+- Android SDK `compileSdk 36` (minimum 34)
 - iOS 12+ (for iOS builds)
+
+---
 
 ## 🚀 Getting Started
 
